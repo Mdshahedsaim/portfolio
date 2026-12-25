@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Md. Shahed Saim · Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d1b2e;--bg2:#13263d;--ink:#eaf1f8;--mute:#9db0c4;--line:#27405c;--acc:#7cc4ff;--chalk:#f6d87a;
+  color-scheme:dark;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){
+  --bg:#f3f7fb;--bg2:#e4edf6;--ink:#0d1b2e;--mute:#45596f;--line:#c3d3e3;--acc:#0b5cad;--chalk:#8a5a00;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f3f7fb;--bg2:#e4edf6;--ink:#0d1b2e;--mute:#45596f;--line:#c3d3e3;--acc:#0b5cad;--chalk:#8a5a00;color-scheme:light}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;font-size:17px}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--chalk);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;align-items:center;height:56px;overflow-x:auto}
+nav b{margin-right:auto;font-weight:800;white-space:nowrap}
+nav a{color:var(--mute);text-decoration:none;font-size:15px;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+.hero{padding:120px 0 96px;border-bottom:1px solid var(--line);background:var(--bg)}
+.hi{font-size:18px;color:var(--mute);font-weight:600;margin:0 0 18px}
+.facts{display:flex;flex-wrap:wrap;gap:14px 40px;margin:40px 0 0;padding:0;list-style:none}
+.facts b{display:block;font-size:20px}
+.facts span{color:var(--mute);font-size:14.5px}
+h1 em{font-style:normal;padding-bottom:.04em;background:linear-gradient(var(--chalk),var(--chalk)) 0 100%/0 .09em no-repeat;animation:ul 1.2s .5s ease-out forwards}
+@keyframes ul{to{background-size:100% .09em}}
+.status{display:inline-flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:44px;padding:10px 20px;border:1px solid var(--line);border-radius:999px;background:var(--bg2);font-size:15px}
+.dot{width:9px;height:9px;border-radius:50%;background:#3ddc84}
+.sep{width:1px;height:16px;background:var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:56px;align-items:center}
+.hero .in{background:var(--bg);padding:8px 0}
+h1{font-size:clamp(44px,9vw,104px);line-height:.98;margin:0 0 28px;font-weight:800;letter-spacing:-.035em}
+h1 span{display:block;color:var(--acc)}
+.lede{font-size:21px;max-width:42ch;color:var(--mute);margin:0 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--acc)}
+.btn.p{background:var(--acc);color:var(--bg)}
+.btn.s{color:var(--acc)}
+.board{background:var(--bg2);border:1.5px solid var(--line);border-radius:18px;padding:26px}
+.board h3{margin:0 0 4px;font-size:18px}
+.board p{margin:0 0 18px;color:var(--mute);font-size:14.5px}
+.m{margin:14px 0}
+.m div{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}
+.m strong{color:var(--chalk);font-size:20px}
+.bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--acc);border-radius:99px;animation:fill 1.6s .3s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes fill{to{width:var(--w)}}
+section{padding:76px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(30px,5vw,46px);margin:0 0 32px;letter-spacing:-.02em;line-height:1.1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:26px}
+.card h3{margin:0 0 6px;font-size:22px;line-height:1.25}
+.tag{color:var(--mute);font-size:14.5px;margin:0 0 14px}
+.card ul,.tl ul{margin:0;padding-left:20px;color:var(--ink)}
+.card li,.tl li{margin:7px 0}
+.thesis{border-left:4px solid var(--chalk);padding-left:24px;max-width:70ch}
+.thesis h3{font-size:26px;margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.chips span{border:1px solid var(--line);border-radius:8px;padding:4px 11px;font-size:14.5px;background:var(--bg2)}
+.sk{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.sk h3{margin:0 0 4px;font-size:19px;color:var(--acc)}
+.tl{border-left:2px solid var(--line);padding-left:26px;margin-left:6px}
+.tl h3{margin:0;font-size:22px}
+.tl .when{color:var(--chalk);font-weight:600;margin:2px 0 10px}
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.edu .y{color:var(--chalk);font-weight:600}
+.edu big{display:block;font-size:34px;font-weight:800;margin-top:10px}
+.contact a.row{display:block;font-size:clamp(20px,4vw,34px);font-weight:600;margin:10px 0;word-break:break-word}
+footer{padding:36px 0;color:var(--mute);font-size:14.5px}
+.more{font-size:24px;margin:52px 0 18px}
+.repos{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.repo{display:block;padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:var(--bg2);color:var(--ink);text-decoration:none}
+.repo:hover{border-color:var(--acc)}
+.repo b{display:block;font-size:19px;margin-bottom:4px}
+.repo span{display:block;color:var(--mute);font-size:15px}
+.repo em{display:inline-block;margin-top:12px;font-style:normal;font-size:13.5px;color:var(--acc)}
+.repo em a{margin-right:18px}
+@media (max-width:760px){
+  .hero{padding:56px 0 48px}.hero .wrap,.two,.sk,.edu,.repos{grid-template-columns:1fr}
+  section{padding:56px 0}body{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){h1 em{animation:none;background-size:100% .09em}.bar i{animation:none;width:var(--w)}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Shahed Saim</b><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="in">
+    <p class="hi">Md. Shahed Saim</p>
+    <h1>I build for the web.<br><em>I teach for a living.</em></h1>
+    <p class="lede">Computer science graduate from IIUC. I make small, practical web apps, and I've taught SSC and HSC students for six years.</p>
+    <div class="btns"><a class="btn p" href="#work">See my work</a><a class="btn s" href="#contact">Get in touch</a></div>
+    <div class="status"><span class="dot"></span>Open to work<span class="sep"></span>Chattogram, <time id="clk"></time></div>
+  </div>
+</div></header>
+
+<section id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <div class="two">
+    <article class="card">
+      <h3>Monthly Rent Slip Generator</h3>
+      <p class="tag">Bangla billing and financial distribution web app · Jul 2026</p>
+      <ul><li>Automates owner deductions, percentage-based partner splits and BDT/AED/USD totals across multiple flats.</li>
+      <li>Digital signature pad using touch or mouse, plus print-ready and PDF slip export in place of handwritten receipts.</li></ul>
+      <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Canvas API</span></div>
+      <p style="margin:20px 0 0"><a class="btn p" href="https://money-slip.netlify.app/" target="_blank" rel="noopener">Visit live site &#8599;</a></p>
+    </article>
+    <article class="card">
+      <h3>Tuition &amp; Study Timetable Manager</h3>
+      <p class="tag">Scheduling web app · Jul 2026</p>
+      <ul><li>Day-wise and student-wise views with a live clock, colour-coded sessions and completion tracking.</li>
+      <li>Saves data in the browser with localStorage, validates forms, and has a password-protected admin panel for creating, editing and deleting sessions.</li></ul>
+      <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>localStorage</span></div>
+      <p style="margin:20px 0 0"><a class="btn p" href="https://ss1512-ssc-timemanager-26-update.netlify.app/" target="_blank" rel="noopener">Visit live site &#8599;</a></p>
+    </article>
+  </div>
+  <h3 class="more">More on GitHub</h3>
+  <div class="repos">
+    <a class="repo" href="https://github.com/Mdshahedsaim/Facial-emotion-detcetion" target="_blank" rel="noopener"><b>Facial emotion detection</b><span>A Python project on detecting emotions from faces.</span><em>Python &#8599;</em></a>
+    <a class="repo" href="https://github.com/Mdshahedsaim/online-shopping" target="_blank" rel="noopener"><b>Online shopping</b><span>An online shopping project.</span><em>View on GitHub &#8599;</em></a>
+    <div class="repo"><b>Tic-tac-toe game</b><span>A browser game built with JavaScript.</span><em><a href="https://mdshahedsaim.github.io/tic-toc-game/" target="_blank" rel="noopener">Play it live &#8599;</a><a href="https://github.com/Mdshahedsaim/tic-toc-game" target="_blank" rel="noopener">GitHub &#8599;</a></em></div>
+    <div class="repo"><b>Calculator</b><span>A simple calculator built as a test project.</span><em><a href="https://mdshahedsaim.github.io/calculator/" target="_blank" rel="noopener">Try it live &#8599;</a><a href="https://github.com/Mdshahedsaim/calculator" target="_blank" rel="noopener">GitHub &#8599;</a></em></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="sk">
+    <div class="card"><h3>Web and technical IT</h3><p>HTML5, CSS3, JavaScript (DOM, Canvas API, localStorage), Python, C/C++, SQL, DBMS, networking, Node.js/Express (basic), Git/GitHub, VS Code, LaTeX</p></div>
+    <div class="card"><h3>Data and machine learning</h3><p>Natural language processing, Sentence-BERT embeddings, information retrieval evaluation, quantitative data analysis</p></div>
+    <div class="card"><h3>Office and productivity</h3><p>Microsoft Excel, Word and PowerPoint, data entry, report writing, documentation, Bangla and English typing</p></div>
+    <div class="card"><h3>Working style</h3><p>Analytical problem solving, communication and presentation, team coordination, time management, stakeholder management</p></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="tl">
+    <h3>Academic Instructor &amp; Private Tutor</h3>
+    <p class="when">Self-employed · 2020 to present</p>
+    <ul>
+      <li>Teach SSC and HSC students Physics, Chemistry, Higher and General Mathematics, ICT and English, one-on-one and in groups.</li>
+      <li>Write study guides, question banks, model papers and diagrams with LaTeX and Microsoft Office.</li>
+      <li>Track each student's progress, study board exam trends, and send regular updates to students and guardians.</li>
+    </ul>
+    <h3 style="margin-top:34px">Full Stack Web Development with JavaScript</h3>
+    <p class="when">Training · Ostad</p>
+    <ul><li>Project-based course covering HTML5, CSS3, modern JavaScript, Chrome DevTools debugging, and the basics of Node.js, Express and MongoDB.</li></ul>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="edu">
+    <div class="card"><span class="y">2026</span><h3>B.Sc. in Computer Science and Engineering</h3><p class="tag">International Islamic University Chittagong</p></div>
+    <div class="card"><span class="y">2020</span><h3>HSC, Science</h3><p class="tag">Chattogram Bandar College</p></div>
+    <div class="card"><span class="y">2018</span><h3>SSC, Science</h3><p class="tag">Hatey Khari School and College</p></div>
+  </div>
+  <p style="margin-top:28px;color:var(--mute)">Languages: Bangla (native), English (professional working proficiency).</p>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <h2>Let's work together</h2>
+  <p style="max-width:48ch;color:var(--mute)">I'm open to IT, analytical, banking and general roles in government and private organisations.</p>
+  <a class="row" href="mailto:ssmd6897@gmail.com">ssmd6897@gmail.com</a>
+  <a class="row" href="tel:+8801999574801">+880 1999-574801</a>
+  <a class="row" href="https://github.com/Mdshahedsaim" rel="noopener">github.com/Mdshahedsaim</a>
+  <p style="color:var(--mute)">Chattogram, Bangladesh</p>
+</div></section>
+
+<footer><div class="wrap">© 2026 Md. Shahed Saim</div></footer>
+<script>
+(function(){var c=document.getElementById('clk');if(!c)return;function t(){try{c.textContent=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Dhaka'}).format(new Date())}catch(e){c.textContent=''}}t();setInterval(t,30000)})();
+</script>
+</body>
+</html>
